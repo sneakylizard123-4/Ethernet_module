@@ -18,7 +18,6 @@ A small SPI Ethernet breakout for the W5500.
 50.0 x 21.4 mm, 4-layer, 1.6 mm FR-4.
 
 ![PCB top copper](images/pcb/01-top-copper.png)
-![Internal planes](images/pcb/04-internal-planes.png)
 
 ## Schematic
 
